@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ing. José Manuel Bracamonte Jerez - Consultoría Técnica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        onyx: '#0b0c0a',
+                        olivet: {
+                            dark: '#0d1109',
+                            accent: '#162214',
+                            light: '#1e3320'
+                        },
+                        accent: '#52b788' 
+                    },
+                    animation: {
+                        'marquee': 'marquee 20s linear infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .lang-en { display: none; }
+        .marquee-container { overflow: hidden; white-space: nowrap; }
+    </style>
+</head>
+<body class="bg-onyx text-slate-300">
+
+    <nav class="fixed w-full z-50 bg-onyx/95 border-b border-white/5 backdrop-blur-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-[10px] tracking-[0.4em] font-bold text-white uppercase">
+                <span class="lang-es">CONSULTORÍA TÉCNICA</span>
+                <span class="lang-en">TECHNICAL CONSULTANCY</span>
+                <span class="text-accent italic">ING. J.M. BRACAMONTE</span>
+            </div>
+            <button onclick="toggleLanguage()" class="text-[10px] font-bold border border-accent text-accent px-5 py-1.5 hover:bg-accent hover:text-onyx transition tracking-widest uppercase">
+                <span id="lang-btn">ENGLISH</span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="relative min-h-screen flex items-center pt-24 pb-12">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="z-10">
+                <div class="mb-6 flex items-center space-x-3">
+                    <span class="h-[1px] w-8 bg-accent"></span>
+                    <span class="text-accent text-[10px] font-bold uppercase tracking-[0.3em]">Bolivia | International Services</span>
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold text-white mb-8 leading-tight">
+                    <span class="lang-es">Ingeniería de Infraestructura y <span class="text-accent">Diseño Vial</span></span>
+                    <span class="lang-en">Infrastructure Engineering and <span class="text-accent">Road Design</span></span>
+                </h1>
+                <div class="text-lg text-slate-400 mb-10 leading-relaxed max-w-xl">
+                    <span class="lang-es italic">"Ingeniero Civil especializado en diseño de infraestructura con +10 años en proyectos estratégicos. Experto en Civil 3D, InfraWorks y metodología BIM."</span>
+                    <span class="lang-en italic">"Civil Engineer specialized in infrastructure design with +10 years in strategic projects. Expert in Civil 3D, InfraWorks, and BIM methodology."</span>
+                </div>
+                <div class="flex flex-wrap gap-4 text-[10px] font-bold tracking-widest">
+                    <div class="bg-white/5 border border-white/10 px-6 py-4">RNI: 42 324</div>
+                    <div class="bg-white/5 border border-white/10 px-6 py-4 uppercase">CI: 7479782 CH.</div>
+                </div>
+            </div>
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-accent/10 blur opacity-30"></div>
+                <div class="relative aspect-[4/5] bg-olivet-dark border border-white/10 overflow-hidden">
+                    <img src="perfil.jpg" alt="José Manuel Bracamonte Jerez" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-transparent py-6 marquee-container border-y border-white/[0.02]">
+        <div class="flex animate-marquee whitespace-nowrap min-w-full">
+            <div class="flex items-center space-x-12 pr-12 shrink-0">
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">CIVIL 3D</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">INFRAWORKS</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">REVIT</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">CYPECAD</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">SAP2000</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">BIM METHODOLOGY</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">DYNAMO</span>
+		<span class="text-accent/30 text-[6px]">●</span>
+            </div>
+            <div class="flex items-center space-x-12 pr-12 shrink-0">
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">CIVIL 3D</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">INFRAWORKS</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">REVIT</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">CYPECAD</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">SAP2000</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">BIM METHODOLOGY</span>
+                <span class="text-accent/30 text-[6px]">●</span>
+                <span class="text-[10px] font-bold text-white/10 uppercase tracking-[0.25em]">DYNAMO</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="py-24 bg-white/[0.01]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-[10px] font-black text-accent tracking-[0.5em] uppercase mb-20 text-center">
+                <span class="lang-es">Educación y Postgrado</span>
+                <span class="lang-en">Education & Postgrad</span>
+            </h2>
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12">
+                <div class="border-l border-white/10 pl-8 space-y-12">
+                    <div class="relative">
+                        <div class="absolute -left-[37px] top-0 w-4 h-4 bg-accent rounded-full border-4 border-onyx"></div>
+                        <h3 class="text-lg text-white font-bold uppercase">
+                            <span class="lang-es">Maestría en Gerencia de la Construcción y Obras Civiles</span>
+                            <span class="lang-en">Master in Construction Management & Civil Works</span>
+                        </h3>
+                        <p class="text-slate-500 text-xs font-bold mt-1 uppercase">UAGRM (Tesis en desarrollo / Thesis pending)</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[37px] top-0 w-4 h-4 bg-white/20 rounded-full border-4 border-onyx"></div>
+                        <h3 class="text-lg text-white font-bold uppercase">
+                            <span class="lang-es">Diplomado en Diseño Estructural Computarizado</span>
+                            <span class="lang-en">Diploma in Computerized Structural Design</span>
+                        </h3>
+                        <p class="text-slate-500 text-xs font-bold mt-1 uppercase">Univ. San Sebastián (Chile)</p>
+                    </div>
+                </div>
+                <div class="border-l border-white/10 pl-8 space-y-12">
+                    <div class="relative">
+                        <div class="absolute -left-[37px] top-0 w-4 h-4 bg-white/20 rounded-full border-4 border-onyx"></div>
+                        <h3 class="text-lg text-white font-bold uppercase">
+                            <span class="lang-es">Diplomado en Aplicación de Herramientas Informáticas</span>
+                            <span class="lang-en">Diploma in Applied Informatics for Construction</span>
+                        </h3>
+                        <p class="text-slate-500 text-xs font-bold mt-1 uppercase">Univ. Autónoma del Beni</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[37px] top-0 w-4 h-4 bg-white/20 rounded-full border-4 border-onyx"></div>
+                        <h3 class="text-lg text-white font-bold uppercase">
+                            <span class="lang-es">Licenciatura en Ingeniería Civil</span>
+                            <span class="lang-en">Bachelor of Civil Engineering</span>
+                        </h3>
+                        <p class="text-slate-500 text-xs font-bold mt-1 uppercase">Universidad del Valle</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <h2 class="text-[10px] font-black text-accent tracking-[0.5em] uppercase mb-20 text-center">
+                <span class="lang-es">Experiencia Profesional</span>
+                <span class="lang-en">Professional Experience</span>
+            </h2>
+            <div class="max-w-5xl mx-auto border-l border-white/10 pl-8 space-y-12">
+                
+                <div class="relative">
+                    <div class="absolute -left-[37px] top-0 w-4 h-4 bg-accent rounded-full border-4 border-onyx"></div>
+                    <p class="text-accent text-[10px] font-bold mb-1">2026 - <span class="lang-es">ACTUALIDAD</span><span class="lang-en">PRESENT</span></p>
+                    <h3 class="text-lg text-white font-bold uppercase">
+                        <span class="lang-es">Ingeniero de Diseño de Vías, Pavimentación y Tráfico</span>
+                        <span class="lang-en">Road Design, Pavement and Traffic Engineer</span>
+                    </h3>
+                    <p class="text-slate-500 text-xs font-bold uppercase italic">"Nova Asunción City" | ECCI SRL</p>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[37px] top-0 w-4 h-4 bg-white/20 rounded-full border-4 border-onyx"></div>
+                    <p class="text-slate-500 text-[10px] font-bold mb-1">2021 - 2025</p>
+                    <h3 class="text-lg text-white font-bold uppercase">
+                        <span class="lang-es">Apoyo en Diseño Vial, Pavimentación y Tráfico</span>
+                        <span class="lang-en">Support in Road Design, Pavement and Traffic</span>
+                    </h3>
+                    <p class="text-slate-500 text-xs font-bold uppercase italic">"Ciudad Nueva Santa Cruz" | ECCI SRL</p>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[37px] top-0 w-4 h-4 bg-white/20 rounded-full border-4 border-onyx"></div>
+                    <p class="text-slate-500 text-[10px] font-bold mb-1">2019 - 2021</p>
+                    <h3 class="text-lg text-white font-bold uppercase">
+                        <span class="lang-es">Proyectista Estructural</span>
+                        <span class="lang-en">Structural Designer</span>
+                    </h3>
+                    <p class="text-slate-500 text-xs font-bold uppercase italic">"Departmental Projects Chuquisaca" | GECECON SRL</p>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[37px] top-0 w-4 h-4 bg-white/20 rounded-full border-4 border-onyx"></div>
+                    <p class="text-slate-500 text-[10px] font-bold mb-1">2019</p>
+                    <h3 class="text-lg text-white font-bold uppercase">
+                        <span class="lang-es">Director de Obra y Director de Sitio</span>
+                        <span class="lang-en">Works Director & Site Director</span>
+                    </h3>
+                    <p class="text-slate-500 text-xs font-bold uppercase italic">FEXPOCRUZ / Pumping Station EBAR B2 | PREMOLTEC SRL</p>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[37px] top-0 w-4 h-4 bg-white/20 rounded-full border-4 border-onyx"></div>
+                    <p class="text-slate-500 text-[10px] font-bold mb-1">2018 - 2019</p>
+                    <h3 class="text-lg text-white font-bold uppercase">
+                        <span class="lang-es">Ingeniero de Diseño Vial</span>
+                        <span class="lang-en">Road Design Engineer</span>
+                    </h3>
+                    <p class="text-slate-500 text-xs font-bold uppercase italic">"Ciudad Nueva Santa Cruz" | Pyunghwa Engineering Consultants (PEC)</p>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[37px] top-0 w-4 h-4 bg-white/20 rounded-full border-4 border-onyx"></div>
+                    <p class="text-slate-500 text-[10px] font-bold mb-1">2017 - 2018</p>
+                    <h3 class="text-lg text-white font-bold uppercase">
+                        <span class="lang-es">Supervisor de Obras Civiles e Ingeniero Residente</span>
+                        <span class="lang-en">Civil Works Supervisor & Resident Engineer</span>
+                    </h3>
+                    <p class="text-slate-500 text-xs font-bold uppercase italic">Combined Cycle Power Plant Warnes | 2M MENMARQ SRL</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white/[0.02] border-y border-white/5">
+        <div class="container mx-auto px-6">
+            <h2 class="text-[10px] font-black text-accent tracking-[0.5em] uppercase mb-16 text-center">
+                <span class="lang-es">Portafolio y Visuales</span>
+                <span class="lang-en">Portfolio & Visuals</span>
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="aspect-video bg-olivet-dark border border-white/10 group overflow-hidden">
+                    <img src="proyecto1.jpg" alt="Render" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition">
+                </div>
+                <div class="aspect-video bg-olivet-dark border border-white/10 relative overflow-hidden">
+                    <video controls class="w-full h-full object-cover">
+                        <source src="video1.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="aspect-video bg-olivet-dark border border-white/10 group overflow-hidden">
+                    <img src="proyecto2.jpg" alt="Render2" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="grid lg:grid-cols-2 gap-20">
+                <div>
+                    <h3 class="text-3xl font-bold text-white mb-8 italic">
+                        <span class="lang-es">Contacto <span class="text-accent">Profesional</span></span>
+                        <span class="lang-en">Professional <span class="text-accent">Contact</span></span>
+                    </h3>
+                    <div class="space-y-6">
+                        <a href="https://wa.me/59167627800" target="_blank" class="flex items-center space-x-6 p-6 bg-white/5 border border-white/5 hover:border-accent/30 transition group">
+                            <i class="fa-brands fa-whatsapp text-3xl text-accent"></i>
+                            <div>
+                                <p class="text-[10px] text-slate-500 uppercase font-bold">WhatsApp</p>
+                                <p class="text-white font-bold">+591 67627800</p>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/jos%C3%A9-manuel-bracamonte-jerez-8721a4145/" target="_blank" class="flex items-center space-x-6 p-6 bg-white/5 border border-white/5 hover:border-blue-500/30 transition group">
+                            <i class="fa-brands fa-linkedin text-3xl text-blue-500"></i>
+                            <div>
+                                <p class="text-[10px] text-slate-500 uppercase font-bold">Networking</p>
+                                <p class="text-white font-bold">LinkedIn Profile</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="space-y-4">
+                    <div class="text-[10px] font-bold text-accent uppercase tracking-widest mb-4">
+                        <span class="lang-es">Enviar Mensaje</span>
+                        <span class="lang-en">Send Message</span>
+                    </div>
+                    <input type="text" placeholder="Nombre / Name" class="w-full bg-white/5 border border-white/10 p-4 text-sm focus:border-accent outline-none">
+                    <input type="email" placeholder="Email" class="w-full bg-white/5 border border-white/10 p-4 text-sm focus:border-accent outline-none">
+                    <textarea placeholder="Mensaje / Message" rows="4" class="w-full bg-white/5 border border-white/10 p-4 text-sm focus:border-accent outline-none"></textarea>
+                    <button type="submit" class="w-full bg-accent text-onyx font-bold py-4 text-xs uppercase tracking-[0.3em] hover:brightness-110 transition">
+                        <span class="lang-es">Enviar Solicitud</span>
+                        <span class="lang-en">Send Request</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center">
+        <p class="text-[9px] text-slate-700 tracking-[0.4em] uppercase">
+            © 2026 José Manuel Bracamonte Jerez | Licencia Clase A | Santa Cruz, Bolivia
+        </p>
+    </footer>
+
+    <script>
+        function toggleLanguage() {
+            const es = document.querySelectorAll('.lang-es');
+            const en = document.querySelectorAll('.lang-en');
+            const btn = document.getElementById('lang-btn');
+            
+            if (btn.innerText === 'ENGLISH') {
+                es.forEach(el => el.style.display = 'none');
+                en.forEach(el => el.style.display = 'inline');
+                btn.innerText = 'ESPAÑOL';
+            } else {
+                es.forEach(el => el.style.display = 'inline');
+                en.forEach(el => el.style.display = 'none');
+                btn.innerText = 'ENGLISH';
+            }
+        }
+    </script>
+</body>
+</html>
